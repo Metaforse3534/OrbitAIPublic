@@ -1,26 +1,16 @@
-
-
 # Orbit AI (Public Beta)
 
-Orbit AI is an integrated intelligent assistant designed to streamline everyday digital tasks through a unified AI-powered interface. It brings together tools for automation, information access, and real-time interaction, aiming to reduce friction between users and their digital workflows.
+Orbit AI is an AI-powered assistant for everyday digital tasks. Depending on the version, connected services, and configuration, it can support workflow automation, browsing and information retrieval, and integrations with external AI APIs.
 
-Inspired by next-generation assistant systems, Orbit AI focuses on simplicity and modular capability: instead of switching between multiple apps and services, users interact with a single environment that coordinates tasks efficiently.
+## Try Orbit AI
 
-Key capabilities may include:
+- [Visit the Orbit AI website](https://www.orbitdev.org/)
+- [Open the Orbit AI app](https://app.orbitdev.org/auth)
+- [View plans and pricing](https://www.orbitdev.org/shop)
+- [Download the latest public beta release](https://github.com/Metaforse3534/OrbitAIPublic/releases/latest)
 
-* Task automation and workflow support
-* AI-assisted browsing and information retrieval
-* Real-time interaction features (depending on connected services)
-* Extensible integration with external AI APIs
+Some features may require third-party services or API access. Availability depends on your configuration and the selected service.
 
-Orbit AI is intended as a flexible platform, and some advanced features may require third-party AI services or API access depending on user configuration.
+## About this repository
 
-## Access
-
-Download and installation instructions are provided through the official distribution channel:
-[https://drive.google.com/file/d/136TVCfSagSf4VdpChBCV8tQTk7lkI3Nq/view](https://drive.google.com/file/d/136TVCfSagSf4VdpChBCV8tQTk7lkI3Nq/view) 0.0.0
-[https://drive.google.com/file/d/1o0WZO22cX6VWE3qoFdHxsFHO7FoP7oXZ/view](https://drive.google.com/file/d/1o0WZO22cX6VWE3qoFdHxsFHO7FoP7oXZ/view) 0.0.1
-[https://drive.google.com/file/d/1eoHK60P9p0drPpbrr6XK4nbhRaTvLwpl/view?usp=sharing](https://drive.google.com/file/d/1eoHK60P9p0drPpbrr6XK4nbhRaTvLwpl/view?usp=sharing) 0.0.5
-[https://drive.google.com/file/d/1qa9kPOcPi1WpRiYoyjkKwOgIVS3EmUZh/view?usp=sharing](https://drive.google.com/file/d/1qa9kPOcPi1WpRiYoyjkKwOgIVS3EmUZh/view?usp=sharing) 0.0.6
-[https://drive.google.com/file/d/1VWwIB0vGTuiIGS9dQkbfoDPc2eXkKlXw/view?usp=sharing](https://drive.google.com/file/d/1VWwIB0vGTuiIGS9dQkbfoDPc2eXkKlXw/view?usp=sharing) 0.0.8
-
+This repository hosts the public beta listing and release downloads. For current product details and access, use the [official Orbit AI website](https://www.orbitdev.org/).
